@@ -1,0 +1,11 @@
+nrc,nombre,seccion,dias,hora_inicio,hora_fin,salon,programa_educativo,id_trabajador_profesor,creditos
+10001,Programación Web,001,Lunes|Miércoles,10:00,12:00,CC101,Ingeniería en Ciencias de la Computación,12345,6
+10002,Bases de Datos,002,Martes|Jueves,08:00,10:00,CC102,Licenciatura en Ciencias de la Computación,67890,6
+10003,Ingeniería de Software,001,Lunes|Miércoles|Viernes,09:00,10:00,CC201,Ingeniería en Ciencias de la Computación,T-001,6
+10004,Inteligencia Artificial,001,Martes|Jueves,12:00,14:00,CC202,Licenciatura en Ciencias de la Computación,T-001,6
+10005,Redes de Computadoras,003,Lunes|Miércoles,14:00,16:00,CC103,Ingeniería en Tecnologias de la Informacion,T-003,6
+10006,Sistemas Operativos,002,Martes|Jueves,16:00,18:00,CC104,Ingeniería en Tecnologias de la Informacion,T-005,6
+10007,Compiladores,001,Lunes|Miércoles|Viernes,11:00,12:00,CC203,Licenciatura en Ciencias de la Computación,T-006,6
+10008,Estructuras de Datos,004,Martes|Jueves,07:00,09:00,CC105,Ingeniería en Ciencias de la Computación,12345,6
+10009,Algoritmos,001,Lunes|Miércoles,18:00,20:00,CC106,Licenciatura en Ciencias de la Computación,67890,6
+10010,Matemáticas Discretas,002,Viernes,08:00,12:00,CC301,Ingeniería en Ciencias de la Computación,T-002,6

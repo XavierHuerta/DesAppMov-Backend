@@ -1,0 +1,26 @@
+"username","password","email","first_name","last_name","tipo_usuario","matricula_o_id_trabajador","curp","rfc","fecha_nacimiento","telefono","ocupacion_o_area_investigacion","cubiculo","edad"
+"admin1","pass1234","admin1@example.com","Admin","Uno","administrador","ADM001","","RFCADM123456","","1234567890","Director","",30
+"alumno1","pass1234","alumno1@example.com","Alumno","Uno","alumno","20240001","CURP12345678901234","RFCALU123456","2005-01-15","1122334455","Estudiante","",19
+"alumno2","pass1234","alumno2@example.com","Alumno","Dos","alumno","20240002","CURP23456789012345","RFCALU234567","2006-02-20","2233445566","Estudiante","",18
+"maestro1","pass1234","maestro1@example.com","Maestro","Uno","maestro","T-001","","RFCMAE123456","1980-05-10","3344556677","Inteligencia Artificial","A-101",44
+"maestro2","pass1234","maestro2@example.com","Maestro","Dos","maestro","T-002","","RFCMAE234567","1985-08-22","4455667788","Bases de Datos","A-102",39
+"admin2","pass5678","admin2@example.com","Admin","Dos","administrador","ADM002","","RFCADM654321","","0987654321","Subdirector","",40
+"alumno3","pass5678","alumno3@example.com","Alumno","Tres","alumno","20240003","CURP34567890123456","RFCALU345678","2004-03-25","3344556677","Estudiante","",20
+"maestro3","pass5678","maestro3@example.com","Maestro","Tres","maestro","T-003","","RFCMAE345678","1990-01-01","5566778899","Redes","A-103",34
+"alumno4","pass6789","alumno4@example.com","Alumno","Cuatro","alumno","20240004","CURP45678901234567","RFCALU456789","2005-04-10","4455667788","Estudiante","",19
+"alumno5","pass6789","alumno5@example.com","Alumno","Cinco","alumno","20240005","CURP56789012345678","RFCALU567890","2006-05-15","5566778899","Estudiante","",18
+"maestro4","pass6789","maestro4@example.com","Maestro","Cuatro","maestro","T-004","","RFCMAE456789","1982-06-20","6677889900","Seguridad Informatica","B-101",42
+"maestro5","pass6789","maestro5@example.com","Maestro","Cinco","maestro","T-005","","RFCMAE567890","1988-07-25","7788990011","Sistemas Operativos","B-102",36
+"admin3","pass6789","admin3@example.com","Admin","Tres","administrador","ADM003","","RFCADM789012","","8899001122","Secretario","",35
+"alumno6","pass1011","alumno6@example.com","Alumno","Seis","alumno","20240006","CURP67890123456789","RFCALU678901","2005-08-11","9900112233","Estudiante","",19
+"maestro6","pass1011","maestro6@example.com","Maestro","Seis","maestro","T-006","","RFCMAE678901","1981-09-12","1122334455","Compiladores","C-101",43
+"alumno7","pass1011","alumno7@example.com","Alumno","Siete","alumno","20240007","CURP78901234567890","RFCALU789012","2006-10-14","2233445566","Estudiante","",18
+"maestro7","pass1011","maestro7@example.com","Maestro","Siete","maestro","T-007","","RFCMAE789012","1986-11-15","3344556677","Ingenieria de Software","C-102",38
+"admin4","pass1011","admin4@example.com","Admin","Cuatro","administrador","ADM004","","RFCADM210987","","4455667788","Tesorero","",45
+"alumno8","pass1213","alumno8@example.com","Alumno","Ocho","alumno","20240008","CURP89012345678901","RFCALU890123","2005-12-18","5566778899","Estudiante","",19
+"maestro8","pass1213","maestro8@example.com","Maestro","Ocho","maestro","T-008","","RFCMAE890123","1983-01-20","6677889900","Robotica","D-101",41
+"alumno9","pass1213","alumno9@example.com","Alumno","Nueve","alumno","20240009","CURP90123456789012","RFCALU901234","2006-02-22","7788990011","Estudiante","",18
+"maestro9","pass1213","maestro9@example.com","Maestro","Nueve","maestro","T-009","","RFCMAE901234","1989-03-25","8899001122","Graficacion","D-102",35
+"alumno10","pass1415","alumno10@example.com","Alumno","Diez","alumno","20240010","CURP01234567890123","RFCALU012345","2005-04-30","9900112233","Estudiante","",19
+"profesor1","pass1234","profesor1@example.com","Profesor","Uno","maestro","12345","","RFCPRO12345","1980-01-01","1231231234","Docente","E-101",40
+"profesor2","pass1234","profesor2@example.com","Profesor","Dos","maestro","67890","","RFCPRO67890","1980-01-01","1231231234","Docente","E-102",40
